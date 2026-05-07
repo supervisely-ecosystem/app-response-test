@@ -1,8 +1,8 @@
 import os
 import json
-import supervisely_lib as sly
-from supervisely_lib.worker_proto import worker_api_pb2 as api_proto
-from supervisely_lib.worker_api.agent_rpc import send_from_memory_generator
+import supervisely as sly
+from supervisely.worker_proto import worker_api_pb2 as api_proto
+from supervisely.worker_api.agent_rpc import send_from_memory_generator
 my_app = sly.AppService()
 def _send_data(out_msg, req_id, logger):
     logger.info('Will send output data.', extra={"request_id": req_id})
